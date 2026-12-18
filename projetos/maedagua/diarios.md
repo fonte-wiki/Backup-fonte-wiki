@@ -2,7 +2,7 @@
 title: Diários de Pesquisa
 description: 
 published: true
-date: 2026-11-06T15:44:50.769Z
+date: 2026-12-18T23:11:00.926Z
 tags: 
 editor: markdown
 dateCreated: 2025-07-12T11:14:10.952Z
@@ -22,3 +22,4 @@ dateCreated: 2025-07-12T11:14:10.952Z
 - [Setembro](/projetos/maedagua/diarios/2026-09)
 - [Outubro](/projetos/maedagua/diarios/2026-10)
 - [Novembro](/projetos/maedagua/diarios/2026-11)
+- [Dezembro](/projetos/maedagua/diarios/2026-12)
